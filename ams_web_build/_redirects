@@ -1,0 +1,29 @@
+# Redirecciones 301 desde la web actual (amscorporate.es) a la nueva
+/servicios            /                          301
+/servicios/           /                          301
+/reestructuraciones   /reestructuracion          301
+/reestructuraciones/  /reestructuracion          301
+/afinanciero          /asesoramiento-financiero  301
+/afinanciero/         /asesoramiento-financiero  301
+/ams-equipo           /equipo                    301
+/ams-equipo/          /equipo                    301
+# Direcciones con .html -> direcciones limpias
+/index.html                    /                          301
+/reestructuracion.html         /reestructuracion          301
+/insolvencia.html              /insolvencia               301
+/informes-periciales.html      /informes-periciales       301
+/asesoramiento-financiero.html /asesoramiento-financiero  301
+/equipo.html                   /equipo                    301
+/experiencia.html              /experiencia               301
+/analisis.html                 /analisis                  301
+/contacto.html                 /contacto                  301
+/aviso-legal.html              /aviso-legal               301
+/politica-privacidad.html      /politica-privacidad       301
+/politica-de-cookies.html      /politica-de-cookies       301
+/microempresas-personas-fisicas.html /microempresas-personas-fisicas 301
+/asesoramiento-acreedor.html /asesoramiento-acreedor 301
+/despachos-de-abogados.html /despachos-de-abogados 301
+/por-que-ams-corporate.html /por-que-ams-corporate 301
+/que-es-la-insolvencia.html /que-es-la-insolvencia 301
+/deber-de-solicitar-el-concurso.html /deber-de-solicitar-el-concurso 301
+/como-presentar-un-concurso-de-acreedores.html /como-presentar-un-concurso-de-acreedores 301
